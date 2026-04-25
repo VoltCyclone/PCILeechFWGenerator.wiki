@@ -370,7 +370,7 @@ Advanced device behavior capture for enhanced firmware realism:
 echo "=== Build Environment Check ==="
 
 # Verify container image
-podman images | grep dma-fw
+podman images | grep pcileechfwgenerator
 
 # Check device binding
 ls -la /dev/vfio/
