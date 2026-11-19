@@ -72,7 +72,7 @@ PCILeech FW Generator extracts a donor card’s PCIe configuration and automatic
 ---
 
 ## Community
-* **Repo**: <https://github.com/ramseymcgrath/PCILeechFWGenerator>  
+* **Repo**: <https://github.com/VoltCyclone/PCILeechFWGenerator>  
 * **Issues / PRs**: help squash bugs or add features  
 * **Discussions**: ask questions, share builds
 

@@ -4,7 +4,7 @@
 
 ```bash
 # Clone repository
-git clone https://github.com/ramseymcgrath/PCILeechFWGenerator
+git clone https://github.com/VoltCyclone/PCILeechFWGenerator
 cd PCILeechFWGenerator
 
 # Create virtual environment
